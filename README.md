@@ -6,8 +6,6 @@ This project focuses on building a comprehensive machine learning pipeline for h
 
 The pipeline includes data preprocessing, exploratory data analysis, dimensionality reduction with PCA, feature selection using multiple techniques, supervised learning with various classification algorithms, unsupervised learning with clustering techniques, hyperparameter tuning, and model deployment with a user-friendly web interface.
 
-![Heart Disease Prediction App](https://i.imgur.com/VqWMeP0.png)
-
 ### Project Status: ✅ Completed
 
 All components of the project have been successfully implemented, from data preprocessing to model deployment. The web application is fully functional and ready to use.
@@ -230,7 +228,6 @@ Once the app is running, you'll see a user-friendly interface with the following
    - Detailed descriptions of all medical terms and measurements
    - Reference ranges for each parameter
 
-![App Interface](https://i.imgur.com/q6WzKqE.png)
 
 ### Deploy with Ngrok (Public Access)
 
