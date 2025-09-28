@@ -228,7 +228,6 @@ Once the app is running, you'll see a user-friendly interface with the following
    - Detailed descriptions of all medical terms and measurements
    - Reference ranges for each parameter
 
-![App Interface](https://i.imgur.com/q6WzKqE.png)
 
 ### Deploy with Ngrok (Public Access)
 
