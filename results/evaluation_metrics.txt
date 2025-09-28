@@ -1,0 +1,13 @@
+Final Model: Tuned Logistic Regression
+Accuracy: 0.9180
+Precision: 0.8966
+Recall: 0.9286
+F1 Score: 0.9123
+AUC: 0.9556
+5-Fold Cross-Validation Accuracy: 0.8513 (±0.0398)
+
+Classification Report:
+Class 0: Precision=0.9375, Recall=0.9091, F1=0.9231, Support=33.0
+Class 1: Precision=0.8966, Recall=0.9286, F1=0.9123, Support=28.0
+Class macro avg: Precision=0.9170, Recall=0.9188, F1=0.9177, Support=61.0
+Class weighted avg: Precision=0.9187, Recall=0.9180, F1=0.9181, Support=61.0

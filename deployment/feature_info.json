@@ -1,0 +1,22 @@
+{
+    "names": [
+        "exang",
+        "cp_4.0",
+        "ca_0.0",
+        "thal_7.0",
+        "thal_3.0",
+        "ca_2.0",
+        "oldpeak",
+        "slope_2.0"
+    ],
+    "types": {
+        "exang": "float64",
+        "cp_4.0": "bool",
+        "ca_0.0": "bool",
+        "thal_7.0": "bool",
+        "thal_3.0": "bool",
+        "ca_2.0": "bool",
+        "oldpeak": "float64",
+        "slope_2.0": "bool"
+    }
+}
